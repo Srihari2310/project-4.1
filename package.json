@@ -1,0 +1,13 @@
+{
+  "name": "quote-generator-history",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fetch random quotes from an external API and store them in a local database history",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "express": "^4.19.0"
+  }
+}

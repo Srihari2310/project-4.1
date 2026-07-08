@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quote Generator with History</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="quote-card">
+        <h1>Quote Generator with History</h1>
+        <p class="subtitle">Fetch a quote from an external API and keep a local history of what you saved.</p>
+        <button id="new-quote-btn">Get a New Quote</button>
+        <article id="quote-display">
+          <p class="placeholder">Tap the button to load your first quote.</p>
+        </article>
+      </section>
+
+      <section class="history-card">
+        <h2>Recent History</h2>
+        <ul id="history-list"></ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
